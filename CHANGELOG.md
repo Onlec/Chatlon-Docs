@@ -40,6 +40,15 @@ Documentatie (README, ARCHITECTURE, USAGE, CONTRIBUTING) is al bijgewerkt met br
 
 ---
 
+## [0.6.0] — 2025-02-03
+
+### Refactor
+- **Branding:** Volledige migratie van legacy MSN/Microsoft branding naar Chatlon/Macrohard.
+- **Styling:** CSS architectuur opgeschoond; prefixes genormaliseerd naar `.chat-` en `.pane-`.
+- **Naming:** Paint applicatie formeel hernoemd naar "PaneT" binnen de code-configuratie.
+
+---
+
 ## [0.5.0] - Desktop Applicaties
 
 **TYPE:** feature

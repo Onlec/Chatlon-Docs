@@ -342,6 +342,19 @@ Fix should check if click target is actually outside, not just any mousedown eve
 
 ---
 
+## BUG-011 — Branding Inconsistencies
+
+**STATUS:** fixed (2025-02-03)
+**SEVERITY:** low
+**FIX APPLIED:** - Alle `.msn-*` CSS classes hernoemd naar `.chat-*`
+- Alle `.boot-xp-*` CSS classes hernoemd naar `.boot-dx-*`
+- `.win-btn` hernoemd naar `.pane-btn`
+- UI teksten gesynchroniseerd naar Macrohard/Panes/Chatlon
+- *Uitzondering:* "start" tekst op taakbalk blijft behouden
+- *Uitzondering:* BrowserPane satire (MSN/Microsoft refs) blijft behouden als feature
+
+---
+
 ## Template for new bugs
 
 ```

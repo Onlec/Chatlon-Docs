@@ -8,6 +8,26 @@ Dit bestand vangt informele notities, beslissingen en context op die niet in CHA
 
 ---
 
+## 2025-02-03 — Sessie 2 (Gemini)
+
+### Context
+- Afronden van de grote Branding Cleanup (BUG-011) en voorbereiding op Presence Detection.
+
+### Gedaan
+- ✅ Volledige code-audit van 17 bestanden uitgevoerd.
+- ✅ Branding volledig gesynchroniseerd tussen CSS en JS.
+- ✅ Satirische elementen in BrowserPane.js geïdentificeerd en behouden.
+- ✅ Definities voor PaneT en .pane-btn vastgelegd.
+
+### Beslissingen
+- De "start" knop behoudt zijn originele tekst ondanks de overstap naar de "Panes" merknaam.
+- BrowserPane mag MSN/Microsoft referenties bevatten vanwege de parodiërende aard van de app.
+
+### Roadmap
+- Volgende taak: Implementatie van Gun.js heartbeats voor 'True Online/Offline' status.
+
+---
+
 ## 2025-02-03 — Sessie 1
 
 ### Context
